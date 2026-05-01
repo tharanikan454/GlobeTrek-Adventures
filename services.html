@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Tour Packages & Travel Support</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href=".\assets\CSS\services.css">
+</head>
+<body>
+  <div class="background-orb orb-one"></div>
+  <div class="background-orb orb-two"></div>
+  <div class="background-grid"></div>
+
+  <main class="page-shell">
+    <section class="hero glass-card">
+      <div class="hero-copy">
+        <span class="eyebrow">Travel Services</span>
+        <h1>Plan every part of the trip from one beautiful place.</h1>
+        <p>
+          Explore tours, hotels, food spots, transport, and guide services with live filters.
+          When you are ready, move straight into booking with the selected service pre-filled.
+        </p>
+        <div class="hero-actions">
+          <a class="ios-button primary" href="#services">Explore Services</a>
+          <a class="ios-button secondary" href="#support">Customer Support</a>
+        </div>
+      </div>
+      <div class="hero-highlight glass-panel">
+        <p class="highlight-label">Now Trending</p>
+        <h2>Honeymoon packages, luxury stays, and custom local tours.</h2>
+        <p class="highlight-meta">Glassmorphism UI • smooth hover states • smart filters</p>
+      </div>
+    </section>
+
+    <section id="services" class="services-layout">
+      <aside class="filters-column glass-card">
+        <div class="section-heading">
+          <span class="eyebrow">Smart Filters</span>
+          <h2>Find the right option faster</h2>
+        </div>
+
+        <div class="filter-group">
+          <label for="searchInput">Search</label>
+          <input id="searchInput" type="search" placeholder="Search service or keyword">
+        </div>
+
+        <div class="filter-group">
+          <label for="categoryFilter">Category</label>
+          <select id="categoryFilter">
+            <option value="all">All categories</option>
+            <option value="tour">Tour Packages</option>
+            <option value="hotel">Hotel Booking</option>
+            <option value="food">Restaurant / Food Guide</option>
+            <option value="transport">Transport Services</option>
+            <option value="guide">Tour Guide Service</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="priceFilter">Price Range</label>
+          <select id="priceFilter">
+            <option value="all">Any price</option>
+            <option value="budget">Budget</option>
+            <option value="mid">Mid Range</option>
+            <option value="premium">Premium</option>
+            <option value="luxury">Luxury</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="ratingFilter">Minimum Rating</label>
+          <select id="ratingFilter">
+            <option value="0">Any rating</option>
+            <option value="3.5">3.5+</option>
+            <option value="4">4.0+</option>
+            <option value="4.5">4.5+</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="locationFilter">Location</label>
+          <select id="locationFilter">
+            <option value="all">All locations</option>
+          </select>
+        </div>
+
+        <div class="filter-group" id="foodTypeWrap">
+          <label for="foodTypeFilter">Food Preference</label>
+          <select id="foodTypeFilter">
+            <option value="all">All options</option>
+            <option value="veg">Vegetarian</option>
+            <option value="non-veg">Non-Vegetarian</option>
+            <option value="mixed">Veg & Non-Veg</option>
+          </select>
+        </div>
+
+        <button id="resetFilters" class="ios-button secondary full-width" type="button">Reset Filters</button>
+      </aside>
+
+      <div class="content-column">
+        <section class="glass-card intro-card">
+          <div class="section-heading">
+            <span class="eyebrow">Available Services</span>
+            <h2>Everything from tours to transport</h2>
+          </div>
+          <p>
+            Browse curated travel services built around your Sri Lanka list: Jaffna, Colombo, Kandy,
+            Nuwara Eliya, Badulla, and Galle, with tours, hotels, food guides, transport, and local support.
+          </p>
+          <div class="stats-row">
+            <div class="stat glass-panel">
+              <strong id="resultCount">0</strong>
+              <span>Results</span>
+            </div>
+            <div class="stat glass-panel">
+              <strong>24/7</strong>
+              <span>Support</span>
+            </div>
+            <div class="stat glass-panel">
+              <strong>1 tap</strong>
+              <span>To Booking</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="service-section">
+          <div class="section-heading">
+            <span class="eyebrow">Cards</span>
+            <h2>Service Catalog</h2>
+          </div>
+          <div id="servicesGrid" class="services-grid"></div>
+          <div id="emptyState" class="glass-card empty-state hidden">
+            <h3>No matching services found</h3>
+            <p>Try changing the filters to see more results.</p>
+          </div>
+        </section>
+
+        <section id="support" class="support-card glass-card">
+          <div>
+            <span class="eyebrow">Customer Support</span>
+            <h2>24/7 help whenever you need it</h2>
+            <p>Reach out through chat or WhatsApp for quick travel help, updates, and booking support.</p>
+          </div>
+          <div class="support-actions">
+            <a class="ios-button primary" href="https://wa.me/94770000000" target="_blank" rel="noreferrer">Chat on WhatsApp</a>
+            <button class="ios-button secondary" type="button" id="chatButton">Open Live Chat</button>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <div id="chatToast" class="chat-toast hidden" aria-live="polite">
+    Live chat is ready. A support agent will be with you shortly.
+  </div>
+
+  <script src=".\assets\JS\services.js"></script>
+</body>
+</html>

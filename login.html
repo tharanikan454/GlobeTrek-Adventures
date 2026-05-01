@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login/Register</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/CSS/login.css">
+</head>
+
+<body>
+  <div class="page">
+    <img
+      class="bg-photo"
+      src="./assets/files/login background.jpg"
+      alt=""
+      aria-hidden="true"
+    >
+
+    <header class="navbar">
+      <nav aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="packages.html">Packages</a>
+        <a href="Resort.html">Resort</a>
+        <a href="transport.html">Transport</a>
+        <a href="guides.html">Travel Guides</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+      </nav>
+    </header>
+
+<main class="content">
+      <section class="form-box" aria-label="Account form">
+        <p class="eyebrow" id="eyebrow">WELCOME BACK</p>
+        <h1 id="title">Login</h1>
+
+        <p class="switch-text" id="switchText">
+          Don't have an account? <a id="toggle" tabindex="0">Register</a>
+        </p>
+
+        <div class="notice" id="notice" role="status" aria-live="polite">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          <span id="noticeText"></span>
+        </div>
+
+        <form id="form" novalidate>
+          <div class="form-panel active" id="loginBox">
+            <div class="input-box">
+              <label for="loginIdentity">Email or name</label>
+              <input type="text" id="loginIdentity" name="loginIdentity" placeholder="Type Email or Name" autocomplete="username" required />
+              <i class="fa-solid fa-user" aria-hidden="true"></i>
+            </div>
+
+            <div class="input-box">
+              <label for="loginPassword">Password</label>
+              <input type="password" id="loginPassword" name="loginPassword" placeholder="Type Password" autocomplete="current-password" required />
+              <i class="fa-solid fa-lock" aria-hidden="true"></i>
+            </div>
+          </div>
+
+          <div class="form-panel" id="registerBox">
+            <div class="register-grid">
+              <div class="input-box">
+                <label for="firstName">First name</label>
+                <input type="text" id="firstName" name="firstName" placeholder="Type First Name" autocomplete="given-name" />
+                <i class="fa-solid fa-user" aria-hidden="true"></i>
+              </div>
+
+              <div class="input-box">
+                <label for="lastName">Last name</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Type Last Name" autocomplete="family-name" />
+                <i class="fa-solid fa-user" aria-hidden="true"></i>
+              </div>
+
+              <div class="input-box wide">
+                <label for="registerEmail">Gmail</label>
+                <input type="email" id="registerEmail" name="registerEmail" placeholder="Type Gmail" autocomplete="email" />
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              </div>
+
+              <div class="input-box wide">
+                <label for="phoneNumber">Phone number</label>
+                <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="Type Phone Number" autocomplete="tel" />
+                <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              </div>
+
+              <div class="input-box">
+                <label for="registerPassword">Password</label>
+                <input type="password" id="registerPassword" name="registerPassword" placeholder="Type Password" autocomplete="new-password" />
+                <i class="fa-solid fa-lock" aria-hidden="true"></i>
+              </div>
+
+              <div class="input-box">
+                <label for="confirmPassword">Confirm password</label>
+                <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Password Again" autocomplete="new-password" />
+                <i class="fa-solid fa-lock" aria-hidden="true"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="method-btn" id="changeBtn">Register method</button>
+            <button type="submit" class="submit-btn" id="submitBtn">Login</button>
+          </div>
+        </form>
+      </section>
+
+      <aside class="side-copy" aria-label="Product message">
+        <p>Discover new places, create new memories.
+          Adventure is waiting just for you.
+          Sign up and start your journey today.
+          Let the world become your story.</p>
+      </aside>
+    </main>
+  </div>
+
+
+  <script src="./assets/JS/login.js"></script>
+</body>
+</html>

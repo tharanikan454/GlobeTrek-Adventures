@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GlobeTrek Adventures | Tour Packages</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/CSS/packages.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header
+        class="hero-section"
+        style="
+          background:
+            linear-gradient(120deg, rgba(7, 16, 31, 0.58), rgba(17, 82, 120, 0.22)),
+            url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80')
+              center/cover;
+        "
+      >
+        <nav class="topbar glass-card">
+          <div>
+            <p class="eyebrow">GlobeTrek Adventures</p>
+            <h1>Explore Our Tour Packages</h1>
+          </div>
+          <div class="nav-actions">
+            <a class="secondary-button nav-link" href="index.html">Home</a>
+            <a class="secondary-button nav-link" href="about.html">About</a>
+            <a class="secondary-button nav-link" href="contact.html">Contact</a>
+            <a class="secondary-button nav-link" href="login.html">Login</a>
+          </div>
+        </nav>
+
+        <div class="hero-content glass-card">
+          <div class="hero-copy">
+            <p class="section-tag">Handpicked adventures</p>
+            <h2>Choose tour packages that fit your style, budget, and dream destination.</h2>
+            <p>
+              Find beach escapes, cultural trips, honeymoon plans, and family holidays with clear
+              pricing, curated itineraries, and simple booking.
+            </p>
+            <div class="hero-actions">
+              <a class="ios-button" href="#booking">Book Your Trip</a>
+              <a class="secondary-button" href="#packages">View Packages</a>
+            </div>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-pill glass-card">
+              <strong>6</strong>
+              <span>Featured packages</span>
+            </div>
+            <div class="stat-pill glass-card">
+              <strong>4.9</strong>
+              <span>Traveler rating</span>
+            </div>
+            <div class="stat-pill glass-card">
+              <strong>24/7</strong>
+              <span>Trip support</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="content-section" id="search">
+          <div class="section-heading">
+            <p class="section-tag">Search / Filter Section</p>
+            <h2>Find the best package for your trip</h2>
+          </div>
+          <form class="glass-card search-grid" id="searchForm">
+            <label>
+              <span>Destination</span>
+              <input type="text" id="destinationSearch" placeholder="Enter destination" />
+            </label>
+            <label>
+              <span>Duration</span>
+              <select id="durationSearch">
+                <option value="all">All Durations</option>
+                <option value="2">2 Days</option>
+                <option value="3">3 Days</option>
+                <option value="4">4 Days</option>
+              </select>
+            </label>
+            <label>
+              <span>Budget / Price range</span>
+              <select id="budgetSearch">
+                <option value="all">All Prices</option>
+                <option value="45000">Up to Rs. 45,000</option>
+                <option value="75000">Up to Rs. 75,000</option>
+                <option value="120000">Up to Rs. 120,000</option>
+              </select>
+            </label>
+            <label>
+              <span>Package type</span>
+              <select id="typeSearch">
+                <option value="all">All Types</option>
+                <option value="Family">Family</option>
+                <option value="Honeymoon">Honeymoon</option>
+                <option value="Adventure">Adventure</option>
+                <option value="Cultural">Cultural</option>
+                <option value="Beach">Beach</option>
+                <option value="Budget">Budget</option>
+              </select>
+            </label>
+            <button class="ios-button" type="submit">Search</button>
+          </form>
+        </section>
+
+        <section class="content-section">
+          <div class="section-heading">
+            <p class="section-tag">Package Categories</p>
+            <h2>Choose your travel style</h2>
+          </div>
+          <div class="category-grid">
+            <article class="glass-card category-card">
+              <div class="category-icon">FM</div>
+              <h3>Family Packages</h3>
+              <p>Comfortable itineraries for all age groups.</p>
+            </article>
+            <article class="glass-card category-card">
+              <div class="category-icon">HN</div>
+              <h3>Honeymoon Packages</h3>
+              <p>Romantic stays and scenic experiences.</p>
+            </article>
+            <article class="glass-card category-card">
+              <div class="category-icon">AD</div>
+              <h3>Adventure Packages</h3>
+              <p>Thrilling journeys and outdoor activities.</p>
+            </article>
+            <article class="glass-card category-card">
+              <div class="category-icon">CT</div>
+              <h3>Cultural Tours</h3>
+              <p>Temples, heritage sites, and local traditions.</p>
+            </article>
+            <article class="glass-card category-card">
+              <div class="category-icon">BC</div>
+              <h3>Beach Tours</h3>
+              <p>Relaxing coastal stays and sunset views.</p>
+            </article>
+            <article class="glass-card category-card">
+              <div class="category-icon">BG</div>
+              <h3>Budget Packages</h3>
+              <p>Affordable plans with smart value.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-section" id="packages">
+          <div class="section-heading">
+            <p class="section-tag">Tour Package Listing</p>
+            <h2>Featured package cards</h2>
+          </div>
+          <div class="package-grid" id="packageGrid"></div>
+        </section>
+
+        <section class="content-section detail-layout">
+          <div class="glass-card detail-panel" id="packageDetails"></div>
+          <div class="glass-card side-panel">
+            <div class="section-heading compact">
+              <p class="section-tag">Included / Excluded</p>
+              <h2>What comes with the trip</h2>
+            </div>
+            <div class="include-grid" id="includeGrid"></div>
+          </div>
+        </section>
+
+        <section class="content-section info-layout">
+          <div class="glass-card info-panel" id="itineraryPanel"></div>
+          <div class="glass-card info-panel" id="pricingPanel"></div>
+        </section>
+
+        <section class="content-section booking-layout">
+          <div class="glass-card booking-panel" id="booking">
+            <div class="section-heading compact">
+              <p class="section-tag">Booking Section</p>
+              <h2>Reserve your package</h2>
+            </div>
+            <form class="booking-form" id="bookingForm">
+              <label>
+                <span>Select date</span>
+                <input type="date" id="bookingDate" required />
+              </label>
+              <label>
+                <span>Number of travelers</span>
+                <select id="travelerCount">
+                  <option value="1">1 Traveler</option>
+                  <option value="2" selected>2 Travelers</option>
+                  <option value="4">4 Travelers</option>
+                  <option value="6">6 Travelers</option>
+                </select>
+              </label>
+              <label>
+                <span>Choose package</span>
+                <select id="bookingPackage"></select>
+              </label>
+              <label>
+                <span>Customer name</span>
+                <input type="text" id="bookingName" placeholder="Enter your full name" required />
+              </label>
+              <label>
+                <span>Email</span>
+                <input type="email" id="bookingEmail" placeholder="Enter your email" required />
+              </label>
+              <label>
+                <span>Phone</span>
+                <input type="tel" id="bookingPhone" placeholder="Enter your phone number" required />
+              </label>
+              <label>
+                <span>Payment reference</span>
+                <input type="text" id="paymentReference" placeholder="Bank slip / transaction ID" />
+              </label>
+              <div class="price-summary glass-card">
+                <span>Total cost</span>
+                <strong id="totalCost">Rs. 0</strong>
+              </div>
+              <button class="ios-button" type="submit">Submit Booking</button>
+            </form>
+          </div>
+
+          <div class="glass-card review-panel">
+            <div class="section-heading compact">
+              <p class="section-tag">Reviews / Ratings</p>
+              <h2>Traveler feedback</h2>
+            </div>
+            <div class="review-list" id="reviewList"></div>
+          </div>
+        </section>
+
+        <section class="content-section">
+          <div class="glass-card contact-panel">
+            <div class="section-heading compact">
+              <p class="section-tag">Contact / Inquiry Section</p>
+              <h2>Need help choosing a package?</h2>
+            </div>
+            <div class="contact-layout">
+              <div class="contact-info">
+                <div class="contact-item"><strong>Phone - </strong>0754543150</div>
+                <div class="contact-item"><strong>Gmail - </strong>globetrekadventures@gmail.com</div>
+                <div class="contact-item"><strong>Support - </strong>Trip planning, pricing help, and itinerary advice.</div>
+              </div>
+              <form class="inquiry-form" id="contactForm">
+                <label>
+                  <span>Your name</span>
+                  <input type="text" id="inquiryName" name="fullName" placeholder="Enter your name" required />
+                </label>
+                <label>
+                  <span>Email</span>
+                  <input type="email" id="inquiryEmail" name="email" placeholder="Enter your email" required />
+                </label>
+                <label>
+                  <span>Subject</span>
+                  <input type="text" id="inquirySubject" name="subject" placeholder="Package question" required />
+                </label>
+                <label>
+                  <span>Message</span>
+                  <textarea rows="5" id="inquiryMessage" name="message" placeholder="Ask about the package" required></textarea>
+                </label>
+                <button class="ios-button" type="submit">Send Inquiry</button>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./assets/JS/packages.js"></script>
+  </body>
+</html>

@@ -1,0 +1,689 @@
+:root {
+  --bg-top: #0c1f33;
+  --bg-mid: #164a63;
+  --bg-bottom: #0c1f33;
+  --glass: rgba(255, 255, 255, 0.18);
+  --glass-strong: rgba(255, 255, 255, 0.26);
+  --border: rgba(255, 255, 255, 0.32);
+  --text-main: #eff7ff;
+  --text-dark: #102031;
+  --text-soft: rgba(239, 247, 255, 0.8);
+  --shadow: 0 24px 60px rgba(5, 20, 36, 0.28);
+  --button-blue: linear-gradient(180deg, #69b8ff 0%, #2e7bff 100%);
+  --button-highlight: rgba(255, 255, 255, 0.7);
+  --section-gap: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Outfit", sans-serif;
+  color: var(--text-main);
+  background:
+    radial-gradient(circle at top left, rgba(255, 255, 255, 0.16), transparent 30%),
+    radial-gradient(circle at top right, rgba(117, 210, 255, 0.14), transparent 20%),
+    linear-gradient(180deg, var(--bg-top) 0%, var(--bg-mid) 42%, var(--bg-bottom) 100%);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.18), transparent 22%),
+    radial-gradient(circle at 80% 10%, rgba(76, 155, 255, 0.2), transparent 18%),
+    radial-gradient(circle at 50% 80%, rgba(255, 255, 255, 0.15), transparent 24%);
+  pointer-events: none;
+}
+
+.page-shell {
+  width: min(1200px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 1.2rem 0 4rem;
+}
+
+.subpage-body {
+  display: block;
+}
+
+.glass-card {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.1));
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(24px) saturate(160%);
+  -webkit-backdrop-filter: blur(24px) saturate(160%);
+}
+
+.hero-section {
+  min-height: 92vh;
+  padding: 1rem 0 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  border-radius: 36px;
+  overflow: hidden;
+  position: relative;
+}
+
+.subpage-hero {
+  min-height: calc(100vh - 5rem);
+  border-radius: 36px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.subpage-nav {
+  margin: 0;
+  padding-inline: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.subpage-content {
+  margin: auto 0;
+  padding: clamp(1rem, 3vw, 2rem);
+  border-radius: 30px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.08));
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: var(--shadow);
+}
+
+.subpage-content h2 {
+  margin-top: 0;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  max-width: 13ch;
+}
+
+.subpage-content p {
+  color: var(--text-soft);
+  max-width: 62ch;
+}
+
+.hero-section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(3, 11, 22, 0.28), rgba(3, 11, 22, 0.5));
+  pointer-events: none;
+}
+
+.hero-section > * {
+  position: relative;
+  z-index: 1;
+}
+
+.topbar,
+.hero-content {
+  margin: 1rem;
+  border-radius: 28px;
+}
+
+.topbar {
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.nav-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.75rem;
+}
+
+.nav-link {
+  min-height: 46px;
+  padding-inline: 1rem;
+}
+
+.topbar h1,
+.hero-copy h2,
+.section-heading h2,
+.detail-header h2,
+.pricing-header h2 {
+  margin: 0;
+}
+
+.eyebrow,
+.section-tag {
+  margin: 0 0 0.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.hero-content {
+  padding: clamp(1.5rem, 4vw, 3rem);
+  display: grid;
+  grid-template-columns: 1.7fr 0.9fr;
+  gap: 1.5rem;
+  align-items: end;
+}
+
+.hero-copy h2 {
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  line-height: 1;
+  max-width: 12ch;
+}
+
+.hero-copy p:not(.section-tag) {
+  max-width: 56ch;
+  color: var(--text-soft);
+  font-size: 1.05rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 1.5rem;
+}
+
+.ios-button,
+.secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 52px;
+  padding: 0.9rem 1.3rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease,
+    border-color 180ms ease,
+    background 180ms ease;
+  cursor: pointer;
+}
+
+.ios-button {
+  background: var(--button-blue);
+  box-shadow:
+    inset 0 1px 0 var(--button-highlight),
+    0 12px 20px rgba(41, 99, 214, 0.3);
+}
+
+.ios-button:hover,
+.ios-button:focus-visible {
+  transform: translateY(-2px) scale(1.01);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    0 18px 30px rgba(32, 91, 222, 0.34);
+}
+
+.secondary-button {
+  background: rgba(255, 255, 255, 0.14);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.secondary-button:hover,
+.secondary-button:focus-visible {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.hero-stats {
+  display: grid;
+  gap: 1rem;
+}
+
+.stat-pill {
+  border-radius: 24px;
+  padding: 1rem 1.1rem;
+}
+
+.stat-pill strong {
+  display: block;
+  font-size: 2rem;
+  margin-bottom: 0.25rem;
+}
+
+.content-section {
+  margin-top: var(--section-gap);
+}
+
+.section-heading {
+  margin-bottom: 1rem;
+}
+
+.section-heading.compact {
+  margin-bottom: 0.9rem;
+}
+
+.search-grid,
+.booking-form,
+.inquiry-form,
+.login-form {
+  padding: 1.2rem;
+  border-radius: 28px;
+}
+
+.standalone-form {
+  margin-top: 1rem;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.search-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1rem;
+  align-items: end;
+}
+
+label {
+  display: grid;
+  gap: 0.5rem;
+}
+
+label span {
+  font-size: 0.92rem;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 18px;
+  padding: 0.95rem 1rem;
+  color: var(--text-main);
+  background: rgba(6, 18, 31, 0.25);
+  outline: none;
+  transition: border-color 180ms ease, background 180ms ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: rgba(129, 202, 255, 0.9);
+  background: rgba(10, 27, 43, 0.34);
+}
+
+option {
+  color: var(--text-dark);
+}
+
+.resort-grid,
+.room-grid,
+.gallery-grid,
+.amenities-grid,
+.review-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.resort-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.resort-card,
+.room-card,
+.gallery-card,
+.amenity-item,
+.review-item {
+  border-radius: 28px;
+  overflow: hidden;
+}
+
+.resort-card {
+  display: grid;
+  background: rgba(255, 255, 255, 0.13);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: var(--shadow);
+}
+
+.card-media,
+.room-media,
+.gallery-media {
+  min-height: 210px;
+  background-size: cover;
+  background-position: center;
+}
+
+.card-body,
+.room-body,
+.gallery-body,
+.review-item,
+.amenity-item {
+  padding: 1.1rem;
+}
+
+.card-topline,
+.detail-meta,
+.pricing-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  align-items: center;
+}
+
+.price-badge,
+.rating-badge,
+.category-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.45rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  font-size: 0.9rem;
+}
+
+.card-actions,
+.room-actions {
+  display: flex;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.card-actions > *,
+.room-actions > * {
+  flex: 1;
+}
+
+.details-layout,
+.pricing-layout,
+.reviews-layout {
+  display: grid;
+  gap: 1rem;
+}
+
+.details-layout {
+  grid-template-columns: 1.3fr 0.8fr;
+}
+
+.pricing-layout,
+.reviews-layout {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.detail-panel,
+.side-panel,
+.pricing-panel,
+.booking-panel,
+.review-panel,
+.contact-panel,
+.about-panel,
+.login-panel {
+  border-radius: 30px;
+  padding: 1.2rem;
+}
+
+.detail-hero {
+  min-height: 280px;
+  border-radius: 24px;
+  margin-bottom: 1rem;
+  background-size: cover;
+  background-position: center;
+}
+
+.detail-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.detail-copy,
+.pricing-list,
+.contact-points {
+  color: var(--text-soft);
+}
+
+.detail-list,
+.pricing-list,
+.contact-points {
+  display: grid;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.detail-list div,
+.offer-card,
+.contact-item {
+  padding: 0.9rem 1rem;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.amenities-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: 1rem;
+}
+
+.amenity-item {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.amenity-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-size: 1.2rem;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.map-card {
+  margin-top: 1rem;
+}
+
+.map-preview {
+  min-height: 190px;
+  margin: 1rem 0;
+  border-radius: 24px;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.2), rgba(38, 94, 137, 0.25)),
+    url("https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=1200&q=80")
+      center/cover;
+  display: grid;
+  align-items: end;
+  padding: 1rem;
+}
+
+.map-preview strong {
+  font-size: 1.1rem;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.room-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.room-card,
+.gallery-card,
+.review-item {
+  background: rgba(255, 255, 255, 0.13);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: var(--shadow);
+}
+
+.room-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.8rem;
+  color: var(--text-soft);
+}
+
+.gallery-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.gallery-body p {
+  margin: 0;
+  color: var(--text-soft);
+}
+
+.pricing-strip {
+  justify-content: space-between;
+  margin: 1rem 0 1.2rem;
+}
+
+.offer-card strong {
+  display: block;
+  margin-bottom: 0.35rem;
+}
+
+.booking-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.price-summary {
+  padding: 1rem;
+  border-radius: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price-summary strong {
+  font-size: 1.6rem;
+}
+
+.review-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.review-item p {
+  color: var(--text-soft);
+}
+
+.contact-points {
+  margin-bottom: 1rem;
+}
+
+.contact-item strong {
+  display: block;
+  color: var(--text-main);
+}
+
+.about-panel p {
+  color: var(--text-soft);
+}
+
+.about-highlights {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.login-form {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  align-items: end;
+}
+
+@media (max-width: 1040px) {
+  .hero-content,
+  .details-layout,
+  .pricing-layout,
+  .reviews-layout,
+  .search-grid,
+  .resort-grid,
+  .room-grid,
+  .gallery-grid,
+  .review-list,
+  .about-highlights,
+  .login-form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero-content {
+    align-items: stretch;
+  }
+
+  .search-grid button {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 720px) {
+  .page-shell {
+    width: min(100% - 1rem, 100%);
+  }
+
+  .topbar,
+  .hero-content,
+  .search-grid,
+  .detail-panel,
+  .side-panel,
+  .pricing-panel,
+  .booking-panel,
+  .review-panel,
+  .contact-panel {
+    padding: 1rem;
+  }
+
+  .topbar,
+  .detail-header,
+  .card-actions,
+  .room-actions,
+  .pricing-strip,
+  .nav-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-content,
+  .search-grid,
+  .resort-grid,
+  .details-layout,
+  .pricing-layout,
+  .room-grid,
+  .gallery-grid,
+  .reviews-layout,
+  .review-list,
+  .amenities-grid,
+  .about-highlights,
+  .login-form {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-copy h2 {
+    max-width: 100%;
+  }
+}

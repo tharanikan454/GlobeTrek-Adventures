@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GlobeTrek Adventures | Explore Our Resorts</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/CSS/Resort.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header
+        class="hero-section"
+        style="
+          background:
+            linear-gradient(120deg, rgba(7, 16, 31, 0.5), rgba(17, 82, 120, 0.18)),
+            url('./assets/files/resort.jpg')
+              center/cover;
+        "
+      >
+        <nav class="topbar glass-card">
+          <div>
+            <p class="eyebrow">GlobeTrek Adventures</p>
+            <h1>Explore Our Resorts</h1>
+          </div>
+          <div class="nav-actions">
+            <a class="secondary-button nav-link" href="index.html">Home</a>
+            <a class="secondary-button nav-link" href="about.html">About</a>
+            <a class="secondary-button nav-link" href="contact.html">Contact</a>
+            <a class="secondary-button nav-link" href="login.html">Login</a>
+            <a class="ios-button" href="#booking">Book Now</a>
+          </div>
+        </nav>
+
+        <div class="hero-content glass-card" id="home">
+          <div class="hero-copy">
+            <p class="section-tag">Sri Lanka stays curated for every route</p>
+            <h2>Find your next dream stay across Jaffna, Colombo, Kandy, Nuwara Eliya, Badulla, and Galle.</h2>
+            <p>
+              Discover city hotels, cultural stays, tea-country resorts, mountain lodges, and
+              southern coast retreats designed for smooth local travel.
+            </p>
+            <div class="hero-actions">
+              <a class="ios-button" href="#search">Book Now</a>
+              <a class="secondary-button" href="#resorts">View Resorts</a>
+            </div>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-pill glass-card">
+              <strong>6</strong>
+              <span>Sri Lanka locations</span>
+            </div>
+            <div class="stat-pill glass-card">
+              <strong>4.8/5</strong>
+              <span>Guest satisfaction</span>
+            </div>
+            <div class="stat-pill glass-card">
+              <strong>24/7</strong>
+              <span>Travel concierge</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="content-section" id="search">
+          <div class="section-heading">
+            <p class="section-tag">Search & Filter</p>
+            <h2>Plan your perfect resort stay</h2>
+          </div>
+          <form class="glass-card search-grid" id="searchForm">
+            <label>
+              <span>Location</span>
+              <select id="locationFilter">
+                <option value="all">All Locations</option>
+              </select>
+            </label>
+            <label>
+              <span>Check-in date</span>
+              <input type="date" id="checkIn" required />
+            </label>
+            <label>
+              <span>Check-out date</span>
+              <input type="date" id="checkOut" required />
+            </label>
+            <label>
+              <span>Guests</span>
+              <select id="guestFilter">
+                <option value="1">1 Guest</option>
+                <option value="2" selected>2 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="6">6 Guests</option>
+              </select>
+            </label>
+            <button class="ios-button" type="submit">Search Resorts</button>
+          </form>
+        </section>
+
+        <section class="content-section" id="resorts">
+          <div class="section-heading">
+            <p class="section-tag">Resort Listing</p>
+            <h2>Featured destinations</h2>
+          </div>
+          <div class="resort-grid" id="resortGrid"></div>
+        </section>
+
+        <section class="content-section details-layout">
+          <div class="glass-card detail-panel" id="resortDetails"></div>
+          <div class="glass-card side-panel">
+            <div class="section-heading compact">
+              <p class="section-tag">Facilities & Amenities</p>
+              <h2>Included comforts</h2>
+            </div>
+            <div class="amenities-grid" id="amenitiesGrid"></div>
+            <div class="map-card">
+              <div class="section-heading compact">
+                <p class="section-tag">Location / Map</p>
+                <h2>Find the resort</h2>
+              </div>
+              <div class="map-preview" id="mapPreview"></div>
+              <a class="secondary-button full-width" id="mapLink" href="#" target="_blank"
+                >Open in Maps</a
+              >
+            </div>
+          </div>
+        </section>
+
+        <section class="content-section">
+          <div class="section-heading">
+            <p class="section-tag">Room Types</p>
+            <h2>Choose the stay that fits your trip</h2>
+          </div>
+          <div class="room-grid" id="roomGrid"></div>
+        </section>
+
+        <section class="content-section">
+          <div class="section-heading">
+            <p class="section-tag">Image Gallery</p>
+            <h2>Resort, room, and outdoor moments</h2>
+          </div>
+          <div class="gallery-grid" id="galleryGrid"></div>
+        </section>
+
+        <section class="content-section pricing-layout">
+          <div class="glass-card pricing-panel" id="pricingPanel"></div>
+          <div class="glass-card booking-panel" id="booking">
+            <div class="section-heading compact">
+              <p class="section-tag">Booking Section</p>
+              <h2>Complete your reservation</h2>
+            </div>
+            <form id="bookingForm" class="booking-form">
+              <label>
+                <span>Check-in</span>
+                <input type="date" id="bookingCheckIn" required />
+              </label>
+              <label>
+                <span>Check-out</span>
+                <input type="date" id="bookingCheckOut" required />
+              </label>
+              <label>
+                <span>Guests</span>
+                <select id="bookingGuests">
+                  <option value="1">1 Guest</option>
+                  <option value="2" selected>2 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="6">6 Guests</option>
+                </select>
+              </label>
+              <label>
+                <span>Selected room</span>
+                <select id="bookingRoom"></select>
+              </label>
+              <div class="price-summary glass-card">
+                <span>Total price</span>
+                <strong id="totalPrice">Rs. 0</strong>
+              </div>
+              <button class="ios-button" type="submit">Book Now</button>
+            </form>
+          </div>
+        </section>
+
+        <section class="content-section reviews-layout">
+          <div class="glass-card review-panel">
+            <div class="section-heading compact">
+              <p class="section-tag">Reviews & Ratings</p>
+              <h2>What guests are saying</h2>
+            </div>
+            <div id="reviewList" class="review-list"></div>
+          </div>
+          <div class="glass-card contact-panel">
+            <div class="section-heading compact">
+              <p class="section-tag">Contact / Inquiry</p>
+              <h2>Send us your questions</h2>
+            </div>
+            <div class="contact-points" id="contactInfo"></div>
+            <form class="inquiry-form">
+              <label>
+                <span>Your name</span>
+                <input type="text" placeholder="Enter your name" required />
+              </label>
+              <label>
+                <span>Email</span>
+                <input type="email" placeholder="Enter your email" required />
+              </label>
+              <label>
+                <span>Message</span>
+                <textarea rows="5" placeholder="Tell us about your travel plans"></textarea>
+              </label>
+              <button class="ios-button" type="submit">Send Inquiry</button>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./assets/JS/Resort.js"></script>
+  </body>
+</html>

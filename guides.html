@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GlobeTrek Adventures | Travel Guides</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/CSS/guides.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header
+        class="hero-section"
+        style="
+          background:
+            linear-gradient(120deg, rgba(7, 16, 31, 0.58), rgba(17, 82, 120, 0.22)),
+            url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1600&q=80')
+              center/cover;
+        "
+      >
+        <nav class="topbar glass-card">
+          <div>
+            <p class="eyebrow">GlobeTrek Adventures</p>
+            <h1>Explore Helpful Travel Guides</h1>
+          </div>
+          <div class="nav-actions">
+            <a class="secondary-button nav-link" href="index.html">Home</a>
+            <a class="secondary-button nav-link" href="about.html">About</a>
+            <a class="secondary-button nav-link" href="contact.html">Contact</a>
+            <a class="secondary-button nav-link" href="login.html">Login</a>
+          </div>
+        </nav>
+
+        <div class="hero-content glass-card">
+          <div class="hero-copy">
+            <p class="section-tag">Smart planning starts here</p>
+            <h2>Helpful travel guides for smoother trips and better memories.</h2>
+            <p>
+              Discover destination ideas, travel tips, food recommendations, accommodation advice,
+              and safety guidance to make every journey easier with GlobeTrek Adventures.
+            </p>
+            <div class="hero-actions">
+              <a class="ios-button" href="#featured">Start Exploring</a>
+              <a class="secondary-button" href="#article">Read More</a>
+            </div>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-pill glass-card">
+              <strong>6+</strong>
+              <span>Guide categories</span>
+            </div>
+            <div class="stat-pill glass-card">
+              <strong>24/7</strong>
+              <span>Travel help</span>
+            </div>
+            <div class="stat-pill glass-card">
+              <strong>4.9</strong>
+              <span>Reader satisfaction</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="content-section" id="search">
+          <div class="section-heading">
+            <p class="section-tag">Search Section</p>
+            <h2>Find the right travel guide fast</h2>
+          </div>
+          <form class="glass-card search-grid" id="searchForm">
+            <label>
+              <span>Search by destination</span>
+              <input type="text" id="destinationSearch" placeholder="Colombo guide" />
+            </label>
+            <label>
+              <span>Search by category</span>
+              <select id="categorySearch">
+                <option value="all">All Categories</option>
+                <option value="Destination Guides">Destination Guides</option>
+                <option value="Accommodation Guides">Accommodation Guides</option>
+                <option value="Transport Guides">Transport Guides</option>
+                <option value="Food & Culture Guides">Food & Culture Guides</option>
+                <option value="Safety Tips">Safety Tips</option>
+                <option value="Budget Travel Tips">Budget Travel Tips</option>
+              </select>
+            </label>
+            <button class="ios-button" type="submit">Search</button>
+          </form>
+        </section>
+
+        <section class="content-section">
+          <div class="section-heading">
+            <p class="section-tag">Guide Categories</p>
+            <h2>Explore by topic</h2>
+          </div>
+          <div class="category-grid">
+            <article class="glass-card category-card">
+              <div class="category-icon">DS</div>
+              <h3>Destination Guides</h3>
+              <p>Popular city and beach guides with must-see highlights.</p>
+            </article>
+            <article class="glass-card category-card">
+              <div class="category-icon">AC</div>
+              <h3>Accommodation Guides</h3>
+              <p>Tips for choosing hotels, resorts, and family stays.</p>
+            </article>
+            <article class="glass-card category-card">
+              <div class="category-icon">TR</div>
+              <h3>Transport Guides</h3>
+              <p>Useful advice on buses, taxis, vans, and private rides.</p>
+            </article>
+            <article class="glass-card category-card">
+              <div class="category-icon">FD</div>
+              <h3>Food & Culture Guides</h3>
+              <p>Local flavors, etiquette, festivals, and unique experiences.</p>
+            </article>
+            <article class="glass-card category-card">
+              <div class="category-icon">SF</div>
+              <h3>Safety Tips</h3>
+              <p>Emergency contacts, health precautions, and travel advice.</p>
+            </article>
+            <article class="glass-card category-card">
+              <div class="category-icon">BG</div>
+              <h3>Budget Travel Tips</h3>
+              <p>Smart savings ideas and affordable planning guidance.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-section" id="featured">
+          <div class="section-heading">
+            <p class="section-tag">Featured Travel Guides</p>
+            <h2>Most useful articles for travelers</h2>
+          </div>
+          <div class="guide-grid" id="guideGrid"></div>
+        </section>
+
+        <section class="content-section">
+          <div class="section-heading">
+            <p class="section-tag">Popular Destinations Guide</p>
+            <h2>Quick destination insights</h2>
+          </div>
+          <div class="destination-grid" id="destinationGrid"></div>
+        </section>
+
+        <section class="content-section info-layout">
+          <div class="glass-card info-panel">
+            <div class="section-heading compact">
+              <p class="section-tag">Travel Tips</p>
+              <h2>Useful travel basics</h2>
+            </div>
+            <div class="tip-list">
+              <div class="tip-item"><strong>Best season to travel</strong><br />December to April is ideal for many coastal and city destinations.</div>
+              <div class="tip-item"><strong>What to pack</strong><br />Light clothing, sunscreen, walking shoes, rain cover, and travel documents.</div>
+              <div class="tip-item"><strong>Currency tips</strong><br />Carry small local currency notes and keep digital payment options ready.</div>
+              <div class="tip-item"><strong>Safety advice</strong><br />Use trusted transport, keep valuables secure, and save emergency contacts.</div>
+              <div class="tip-item"><strong>Local customs</strong><br />Dress respectfully at religious places and greet politely.</div>
+              <div class="tip-item"><strong>Weather guidance</strong><br />Check regional rain patterns before planning hill or beach visits.</div>
+            </div>
+          </div>
+
+          <div class="glass-card info-panel">
+            <div class="section-heading compact">
+              <p class="section-tag">Accommodation Tips</p>
+              <h2>Stay smarter</h2>
+            </div>
+            <div class="tip-list">
+              <div class="tip-item"><strong>Hotel choose பண்ணுவது எப்படி</strong><br />Compare location, reviews, room size, and transport access.</div>
+              <div class="tip-item"><strong>Resort booking tips</strong><br />Book early for weekends and peak seasons to get better rates.</div>
+              <div class="tip-item"><strong>Budget vs luxury stay</strong><br />Choose budget stays for city trips and luxury stays for relaxing escapes.</div>
+              <div class="tip-item"><strong>Family-friendly stay tips</strong><br />Check for extra beds, kid meals, and nearby attractions.</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-section info-layout">
+          <div class="glass-card info-panel">
+            <div class="section-heading compact">
+              <p class="section-tag">Transportation Tips</p>
+              <h2>Move around with ease</h2>
+            </div>
+            <div class="tip-list">
+              <div class="tip-item"><strong>Bus / taxi / van use பண்ணுவது</strong><br />Choose buses for budget trips, taxis for fast city travel, and vans for families.</div>
+              <div class="tip-item"><strong>Airport transfer tips</strong><br />Pre-book your ride to avoid delays and pricing confusion.</div>
+              <div class="tip-item"><strong>Private transport benefits</strong><br />Flexible timing, comfort, and direct route support.</div>
+              <div class="tip-item"><strong>Group travel options</strong><br />Mini vans and coaches are best for comfort and luggage space.</div>
+            </div>
+          </div>
+
+          <div class="glass-card info-panel">
+            <div class="section-heading compact">
+              <p class="section-tag">Food & Culture</p>
+              <h2>What to try and how to enjoy it</h2>
+            </div>
+            <div class="tip-list">
+              <div class="tip-item"><strong>Local food recommendations</strong><br />Try kottu, hoppers, seafood curry, milk rice, and local sweets.</div>
+              <div class="tip-item"><strong>Cultural etiquette</strong><br />Remove footwear at temples and ask before taking close portraits.</div>
+              <div class="tip-item"><strong>Festivals</strong><br />Check local calendars for colorful cultural and religious events.</div>
+              <div class="tip-item"><strong>Things to try</strong><br />Train rides, tea estate visits, beach sunsets, and street food walks.</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-section">
+          <div class="glass-card info-panel">
+            <div class="section-heading compact">
+              <p class="section-tag">Safety & Emergency Info</p>
+              <h2>Important do's and don'ts</h2>
+            </div>
+            <div class="safety-grid">
+              <div class="tip-item"><strong>Emergency contacts</strong><br />Police, ambulance, hotel contact, and family contact list ready-a vechukkonga.</div>
+              <div class="tip-item"><strong>Safe travel advice</strong><br />Night travel-ku trusted transport use pannunga and shared location on pannunga.</div>
+              <div class="tip-item"><strong>Health precautions</strong><br />Drink bottled water, basic medicine carry pannunga, and sunscreen use pannunga.</div>
+              <div class="tip-item"><strong>Important do's and don'ts</strong><br />Respect local places, avoid risky isolated areas, and keep ID copies safe.</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-section article-layout" id="article">
+          <div class="glass-card article-panel" id="articlePanel"></div>
+          <div class="glass-card related-panel">
+            <div class="section-heading compact">
+              <p class="section-tag">Related Guides</p>
+              <h2>More to explore</h2>
+            </div>
+            <div class="related-list" id="relatedList"></div>
+          </div>
+        </section>
+
+        <section class="content-section">
+          <div class="glass-card contact-panel">
+            <div class="section-heading compact">
+              <p class="section-tag">Contact / Help Section</p>
+              <h2>Need travel advice?</h2>
+            </div>
+            <div class="contact-layout">
+              <div class="contact-info">
+                <div class="contact-item"><strong>Gmail - </strong>globetrekadventures@gmail.com</div>
+                <div class="contact-item"><strong>Phone - </strong>0754543150</div>
+                <div class="contact-item"><strong>Support - </strong>Destination help, stay advice, and planning guidance.</div>
+              </div>
+              <form class="inquiry-form" id="contactForm">
+                <label>
+                  <span>Your name</span>
+                  <input type="text" placeholder="Enter your name" required />
+                </label>
+                <label>
+                  <span>Email</span>
+                  <input type="email" placeholder="Enter your email" required />
+                </label>
+                <label>
+                  <span>Message</span>
+                  <textarea rows="5" placeholder="Ask for travel help"></textarea>
+                </label>
+                <button class="ios-button" type="submit">Send Message</button>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./assets/JS/guides.js"></script>
+  </body>
+</html>
